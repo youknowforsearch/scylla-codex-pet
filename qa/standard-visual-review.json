@@ -1,0 +1,137 @@
+{
+  "ok": true,
+  "scope": "All nine standard rows after shared fixed registration; contact sheet and ordered state preview frames reviewed.",
+  "registration_self_checks": [
+    "Required source/output counts match for every state",
+    "Transformed source bounds and output pixels stay off cell edges",
+    "Jump frames unchanged byte-for-byte in pixel data",
+    "First-pose turquoise body height within2px of149px target"
+  ],
+  "visual_findings": {
+    "identity": "Current smiling ScyllaDB mascot coherent across all nine states; state-specific attached props match intended official variants.",
+    "gait": "Right and left gaze and alternating tentacle shuffle correctly directed.",
+    "idle": "Visible gentle blink loop.",
+    "waving": "Attached outer tentacle raises and returns.",
+    "jumping": "Real lift and settle retained, consistent scale against idle.",
+    "failed": "Deflated half-lidded frown and recovery.",
+    "waiting": "Headset and expectant eye movement.",
+    "running": "Laptop, keyboard-touching tentacles and concentrated blink.",
+    "review": "Hardhat/clipboard inspection with eye and eyelid movement.",
+    "bounds": "No clipping, neighboring-frame overlap, or detached effects seen.",
+    "remaining": "Final chroma despill and full extended-atlas gates remain with parent."
+  },
+  "preview_checks": {
+    "failed": {
+      "frames": 8,
+      "distinct_frames": 8,
+      "durations_ms": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        240
+      ]
+    },
+    "idle": {
+      "frames": 6,
+      "distinct_frames": 6,
+      "durations_ms": [
+        280,
+        110,
+        110,
+        140,
+        140,
+        320
+      ]
+    },
+    "jumping": {
+      "frames": 5,
+      "distinct_frames": 5,
+      "durations_ms": [
+        140,
+        140,
+        140,
+        140,
+        280
+      ]
+    },
+    "review": {
+      "frames": 6,
+      "distinct_frames": 6,
+      "durations_ms": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        280
+      ]
+    },
+    "running-left": {
+      "frames": 8,
+      "distinct_frames": 8,
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    "running-right": {
+      "frames": 8,
+      "distinct_frames": 8,
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    "running": {
+      "frames": 6,
+      "distinct_frames": 6,
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    "waiting": {
+      "frames": 6,
+      "distinct_frames": 6,
+      "durations_ms": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        260
+      ]
+    },
+    "waving": {
+      "frames": 4,
+      "distinct_frames": 4,
+      "durations_ms": [
+        140,
+        140,
+        140,
+        280
+      ]
+    }
+  },
+  "final_v2_approved": false
+}

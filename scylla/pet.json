@@ -1,0 +1,7 @@
+{
+  "id": "scylla",
+  "displayName": "Scylla",
+  "description": "ScyllaDB's smiling sea monster with laptop, headset, and clipboard work poses.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp"
+}

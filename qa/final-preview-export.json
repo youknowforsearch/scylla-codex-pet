@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "exact_atlas_sha256": "6bf4bb704b37e59c059604955218aabc4eeef11adc976a511c5ae9717d2fadec",
+  "atlas_dimensions": [
+    1536,
+    2288
+  ],
+  "standard_frame_counts": {
+    "idle": 6,
+    "running-right": 8,
+    "running-left": 8,
+    "waving": 4,
+    "jumping": 5,
+    "failed": 8,
+    "waiting": 6,
+    "running": 6,
+    "review": 6
+  },
+  "look_frame_count": 16,
+  "native_transition_dimensions": [
+    192,
+    208
+  ],
+  "output": "/home/amirh/Documents/Codex/2026-12-11/do/outputs/scylla-codex-pet/previews",
+  "artwork_redrawn": false
+}
